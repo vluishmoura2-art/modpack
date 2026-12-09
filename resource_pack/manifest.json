@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Modpack - Resource Pack",
+    "description": "Texturas e definições visuais do Modpack Minecraft Bedrock.",
+    "uuid": "8f2c1d74-6a39-4b05-b7e1-93d6c0a542ef",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "a54e0b92-7c31-4d68-8f25-2b19e6c703da",
+      "version": [1, 0, 0]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Modpack - Behavior Pack",
+    "description": "Dados e biomas do Modpack Minecraft Bedrock.",
+    "uuid": "3d4a6f20-9b17-4c83-ae51-7280b9c14d62",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "c18e7b35-2a64-4f90-9d31-5b72a8e40613",
+      "version": [1, 0, 0]
+    }
+  ]
+}
